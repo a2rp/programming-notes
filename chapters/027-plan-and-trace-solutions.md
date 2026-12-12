@@ -51,3 +51,7 @@ OUTPUT passedCount
 ```
 
 **Solved:** 70, 55, and 91 meet the condition. The result is 3. The trace should show the counter changing from 0 to 1 to 2 to 3.
+
+## References
+
+- [CS50: Introduction to Computer Science](https://cs50.harvard.edu/x/)

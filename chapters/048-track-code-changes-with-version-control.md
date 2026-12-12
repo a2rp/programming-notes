@@ -36,3 +36,7 @@ A branch is a separate line of work. Developers can make a change on a branch, r
 Add a small function, test it, inspect the diff, then record it with a message such as `Add score average helper`.
 
 **Solved workflow:** implement the helper, run its tests, review only the intended source and test files, stage those files, commit with the message, and verify the new commit appears in history. Do not include temporary output or private credentials.
+
+## References
+
+- [Pro Git book](https://git-scm.com/book/en/v2)

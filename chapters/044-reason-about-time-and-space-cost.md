@@ -37,3 +37,7 @@ Linear search may find its target immediately, but in the worst case scans all `
 Plan A checks every item once. Plan B compares every item with every other item. Describe growth for n values.
 
 **Solved:** Plan A performs proportional work `O(n)`. Plan B performs proportional to `n^2` pair checks, so `O(n^2)`. For large inputs, Plan A usually scales better, though exact runtime also depends on constants and data.
+
+## References
+
+- [MIT Introduction to Algorithms](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/)

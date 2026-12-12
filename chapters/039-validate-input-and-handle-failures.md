@@ -43,3 +43,7 @@ END IF
 ```
 
 **Solved:** 12 and 3 output 4; 12 and 0 show the clear error message. No invalid division is attempted.
+
+## References
+
+- [MDN: Error handling](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Control_flow_and_error_handling)

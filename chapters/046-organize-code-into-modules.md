@@ -35,3 +35,7 @@ Libraries provide tested functionality such as date handling, file operations, o
 Separate an order program into `input`, `pricing`, and `display` responsibilities.
 
 **Solved design:** `input.readOrder()` returns validated items; `pricing.calculateTotal(items)` returns the amount; `display.showReceipt(total)` formats the result. Data flows through explicit parameters and return values, so each module can be tested alone.
+
+## References
+
+- [MDN: JavaScript modules](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules)

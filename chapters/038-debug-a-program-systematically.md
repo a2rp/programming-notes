@@ -46,3 +46,7 @@ OUTPUT total
 ```
 
 **Solved:** The accumulator must begin at the additive identity, 0. The repaired total is 9. Starting at 1 would incorrectly produce 10.
+
+## References
+
+- [MDN: Debugging JavaScript](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Debugging_JavaScript)

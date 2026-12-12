@@ -57,3 +57,7 @@ END FOR
 ```
 
 **Solved:** The first matching value is 9. `BREAK` prevents unnecessary checks of 12. If no value matches, `found` remains false and the caller should handle that case.
+
+## References
+
+- [MDN: Loops](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Loops)

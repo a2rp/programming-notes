@@ -41,3 +41,7 @@ RETURN NOT_FOUND
 ```
 
 **Solved:** index 0 fails; index 1 has score 55, so result is 1. Since the condition is not exact equality, this is a linear search for the first match.
+
+## References
+
+- [NIST: Searching algorithms](https://www.nist.gov/dads)

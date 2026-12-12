@@ -45,3 +45,7 @@ END FOR
 ```
 
 **Solved:** The result is `[5, 2]`. The original list remains unchanged, which makes the transformation easy to reason about.
+
+## References
+
+- [MDN: Array](https://developer.mozilla.org/en-US/docs/Glossary/Array)

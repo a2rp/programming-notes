@@ -37,3 +37,7 @@ OUTPUT characterCount, byteCount
 ```
 
 **Solved:** For a simple ASCII message `"Hi"`, both counts are 2. For many non-ASCII messages, the UTF-8 byte count can be larger. The exact Unicode length function depends on the language and what it counts as a character.
+
+## References
+
+- [W3C: Character encodings](https://www.w3.org/International/articles/definitions-characters/)

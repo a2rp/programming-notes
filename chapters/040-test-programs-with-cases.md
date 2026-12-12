@@ -43,3 +43,7 @@ ASSERT isEven(-2) = true
 ```
 
 **Solved:** These tests cover positive even, positive odd, zero, and negative even values. The function can use `number MOD 2 = 0` under the language's remainder rules.
+
+## References
+
+- [MDN: JavaScript testing](https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Testing)

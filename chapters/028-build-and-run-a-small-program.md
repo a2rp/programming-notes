@@ -43,3 +43,7 @@ OUTPUT "Perimeter: ", perimeter
 ```
 
 **Solved:** width 4, height 3 gives area 12 and perimeter 14. Record those as expected results and compare them with the actual run.
+
+## References
+
+- [MDN: Environment setup](https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Environment_setup)

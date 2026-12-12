@@ -37,3 +37,7 @@ OUTPUT values[middleIndex]
 ```
 
 **Solved:** sorted values are `[1, 3, 5, 6, 9]`; middle index is 2; median is 5. For an even number of values, define whether to average the two middle values.
+
+## References
+
+- [NIST: Sorting algorithms](https://www.nist.gov/dads)

@@ -39,3 +39,7 @@ END IF
 ```
 
 **Solved:** blank names and path traversal attempts are rejected. A production program should use platform-safe path APIs and verify the resolved path stays inside its allowed directory.
+
+## References
+
+- [OWASP Secure Coding Practices](https://owasp.org/www-project-secure-coding-practices-quick-reference-guide/)

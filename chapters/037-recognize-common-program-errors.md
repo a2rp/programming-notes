@@ -36,3 +36,7 @@ perimeter = 2 * (width + height)
 ```
 
 **Solved:** the incorrect expression gives 11; the corrected expression gives `2 * 7 = 14`. A test with unequal sides makes the mistake visible.
+
+## References
+
+- [MDN: JavaScript errors](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Errors)

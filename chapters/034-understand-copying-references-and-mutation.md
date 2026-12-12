@@ -36,3 +36,7 @@ APPEND(updatedScores, 90)
 ```
 
 **Solved:** original remains `[70, 80]`; updated list is `[70, 80, 90]`. For nested collections, a shallow copy may still share inner lists, so choose copy depth intentionally.
+
+## References
+
+- [MDN: JavaScript data structures](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures)

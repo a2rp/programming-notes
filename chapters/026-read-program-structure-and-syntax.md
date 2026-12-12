@@ -54,3 +54,7 @@ END FUNCTION
 ```
 
 **Solved:** The function is the outer block. The conditional has two branches. For input 4 it outputs `Positive`; for 0 it outputs `Zero or negative`.
+
+## References
+
+- [MDN: Syntax and grammar](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Lexical_grammar)

@@ -50,3 +50,7 @@ END CLASS
 ```
 
 **Solved:** setting 85 succeeds; setting 120 returns an error and does not corrupt the stored score. Exact class syntax and access rules depend on the language.
+
+## References
+
+- [MDN: Object-oriented programming](https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Advanced_JavaScript_objects/Object-oriented_programming)

@@ -45,3 +45,7 @@ OUTPUT message
 ```
 
 **Solved:** output is `Hello, Mina`. The actual program should handle read and write errors and should use a safe path selected for the application.
+
+## References
+
+- [MDN: File system APIs](https://developer.mozilla.org/en-US/docs/Web/API/File_System_API)

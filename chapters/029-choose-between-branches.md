@@ -55,3 +55,7 @@ END MATCH
 ```
 
 **Solved:** choice 2 outputs `View`; choice 8 reaches the default. Test all cases including the default.
+
+## References
+
+- [MDN: Conditional statements](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Conditionals)

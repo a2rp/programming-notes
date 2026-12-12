@@ -45,3 +45,7 @@ END FOR
 ```
 
 **Solved:** `counts["red"] = 2` and `counts["blue"] = 1`. Check whether a key exists before reading it, because missing-key behavior varies by language.
+
+## References
+
+- [MDN: Keyed collections](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Keyed_collections)

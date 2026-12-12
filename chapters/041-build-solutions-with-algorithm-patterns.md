@@ -54,3 +54,7 @@ ELSE OUTPUT total / count
 ```
 
 **Solved:** positive values are 2 and 6. Total is 8, count is 2, average is 4. The zero-count case prevents division by zero.
+
+## References
+
+- [NIST Dictionary of Algorithms and Data Structures](https://www.nist.gov/dads)

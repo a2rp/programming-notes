@@ -49,3 +49,7 @@ OUTPUT "Hello, ", displayName
 ```
 
 **Solved:** missing input displays `Hello, Guest`; input `"  Nia "` displays `Hello, Nia`. The blank check is separate from the missing-value check.
+
+## References
+
+- [MDN: null](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/null)

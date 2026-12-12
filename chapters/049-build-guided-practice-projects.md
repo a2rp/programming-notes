@@ -37,3 +37,7 @@ For any project, write a short specification, sample input/output, data model, a
 Define three tests for the score tracker.
 
 **Solved:** (1) input 80 and 60, stop: count 2, average 70, highest 80, pass count 2; (2) input 49: pass count 0; (3) no scores: show the empty-state message without division. These tests check normal, boundary-related, and empty cases.
+
+## References
+
+- [CS50: Introduction to Computer Science](https://cs50.harvard.edu/x/)

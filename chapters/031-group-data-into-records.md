@@ -44,3 +44,7 @@ OUTPUT product.name, lineTotal
 ```
 
 **Solved:** Output identifies Notebook and total `13.5`. A complete inventory program would also check that enough units are in stock.
+
+## References
+
+- [MDN: JavaScript objects](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Working_with_objects)
