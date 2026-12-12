@@ -41,3 +41,7 @@ Recursion often expresses traversal of a tree naturally because each child is it
 Find the sum of `[2, 4, 6]` with a loop, then describe a recursive approach.
 
 **Solved iterative:** initialize total to 0 and add values, giving 12. **Solved recursive:** `sum([]) = 0`; `sum([first, ...rest]) = first + sum(rest)`, giving `2 + 4 + 6 + 0 = 12`. For large lists, consider stack depth and language limits.
+
+## References
+
+- [NIST: Recursion](https://www.nist.gov/dads/HTML/recursion.html)

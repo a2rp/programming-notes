@@ -43,3 +43,7 @@ total = REDUCE(doubled, 0, (sum, value) => sum + value)
 ```
 
 **Solved:** doubled list is `[4, 6, 8]`, total is 18. A loop can produce the same result; choose the style that is clearest in the language and project.
+
+## References
+
+- [MDN: Functional programming](https://developer.mozilla.org/en-US/docs/Glossary/First-class_Function)

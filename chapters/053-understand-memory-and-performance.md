@@ -31,3 +31,7 @@ Prefer a clear correct implementation first. If it is too slow, measure the rele
 Choose how to find a value in a large sorted list and explain the tradeoff.
 
 **Solved:** Binary search repeatedly halves the search range and has logarithmic comparison growth, but requires sorted data and a consistent ordering. Linear search works without sorting but may inspect every item. If the list is small or searched once, linear search may be simpler; measure the real use case.
+
+## References
+
+- [MDN: Memory management](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Memory_management)
