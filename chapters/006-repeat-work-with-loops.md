@@ -78,3 +78,7 @@ END FOR
 ```
 
 **Solved:** For input `4`, the products are 4, 8, 12, 16, and 20. The loop executes five times because the multiplier moves from 1 through 5.
+
+## References
+
+- [MDN: Looping code](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Loops)

@@ -80,3 +80,7 @@ OUTPUT shipping, total
 ```
 
 **Solved:** For `orderValue = 44`, shipping is `6` and total is `50`. For `orderValue = 50`, shipping is `0` and total is `50`. The boundary test confirms the rule says “at least.”
+
+## References
+
+- [MDN: Conditional statements](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Conditionals)

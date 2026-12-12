@@ -49,3 +49,7 @@ OUTPUT hours, remainingMinutes
 ```
 
 **Solved:** For 135 minutes, output is 2 hours and 15 minutes. The comment states an invariant that helps check the result instead of repeating the syntax.
+
+## References
+
+- [Google style guide: comments](https://google.github.io/styleguide/jsguide.html#js-comments)

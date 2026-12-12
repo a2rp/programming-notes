@@ -66,3 +66,7 @@ OUTPUT initials
 ```
 
 **Solved:** the first characters are `M` and `S`, so the output is `M.S.`. A robust version validates that both strings contain at least one character first.
+
+## References
+
+- [MDN: String](https://developer.mozilla.org/en-US/docs/Glossary/String)

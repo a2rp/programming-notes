@@ -64,3 +64,7 @@ END FUNCTION
 ```
 
 **Solved:** `digitSum(472)` is `2 + digitSum(47)`, then `2 + 7 + digitSum(4)`, giving `2 + 7 + 4 = 13`. A production version should decide how negative inputs are handled.
+
+## References
+
+- [NIST: Recursion](https://www.nist.gov/dads/HTML/recursion.html)

@@ -65,3 +65,7 @@ END IF
 ```
 
 **Solved:** For `4` and `3`, output is `Sum: 7` and `Product: 12`. Invalid text is rejected before arithmetic.
+
+## References
+
+- [CS50: Introduction to Computer Science](https://cs50.harvard.edu/x/)

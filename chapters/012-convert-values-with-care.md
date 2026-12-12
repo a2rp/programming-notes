@@ -55,3 +55,7 @@ END IF
 ```
 
 **Solved:** Input `"20"` becomes integer 20 and displays `Adult`; input `"12x"` displays `Invalid age`. Validation precedes conversion and comparison.
+
+## References
+
+- [MDN: Type coercion](https://developer.mozilla.org/en-US/docs/Glossary/Type_coercion)

@@ -79,3 +79,7 @@ OUTPUT subtotal, tax, total
 ```
 
 **Solved:** With inputs `20` and `4`, output `80, 4, 84`. Test another case such as `0` items to confirm the total remains zero.
+
+## References
+
+- [CS50: Introduction to Computer Science](https://cs50.harvard.edu/x/)

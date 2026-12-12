@@ -51,3 +51,7 @@ OUTPUT name, age, completedCourses, isActive
 ```
 
 **Solved:** The four values use types matching their meaning. If `age` were stored as text, later numeric comparisons would require a validated conversion.
+
+## References
+
+- [MDN: Data structures](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures)

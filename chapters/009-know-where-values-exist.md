@@ -70,3 +70,7 @@ OUTPUT result
 ```
 
 **Solved:** `discount` is local; `price` and `rate` arrive as parameters; result is `80`. The function has no hidden state and can be called with other values safely.
+
+## References
+
+- [MDN: Scope](https://developer.mozilla.org/en-US/docs/Glossary/Scope)

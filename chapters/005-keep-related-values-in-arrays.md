@@ -72,3 +72,7 @@ OUTPUT maximum
 ```
 
 **Solved:** `68` is replaced by `92`; neither `81` nor `77` is larger. The result is `92`. For a robust implementation, handle an empty array separately before reading its first item.
+
+## References
+
+- [MDN: Array](https://developer.mozilla.org/en-US/docs/Glossary/Array)

@@ -52,3 +52,7 @@ OUTPUT flags
 ```
 
 **Solved:** XOR changes the selected bit and leaves other bits alone, so `0010 XOR 0100 = 0110`. Applying the same operation again restores `0010`.
+
+## References
+
+- [MDN: Bitwise operators](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators)

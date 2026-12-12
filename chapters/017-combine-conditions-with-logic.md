@@ -45,3 +45,7 @@ allowed = accountActive AND (passwordValid OR recoveryCodeValid)
 ```
 
 **Solved:** Active account with invalid password but valid recovery code is allowed. An inactive account is denied even if both credentials are valid. Parentheses make the rule explicit.
+
+## References
+
+- [MDN: Logical operators](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Logical_AND)

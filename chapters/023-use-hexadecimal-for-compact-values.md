@@ -51,3 +51,7 @@ OUTPUT HEX_DIGIT(highDigit), HEX_DIGIT(lowDigit)
 ```
 
 **Solved:** `173 DIV 16 = 10`, which maps to `A`; remainder is `13`, which maps to `D`. The byte is `AD` in hexadecimal. A general implementation needs a lookup from 0 through 15 to the symbols `0` through `F`.
+
+## References
+
+- [MDN: Hexadecimal](https://developer.mozilla.org/en-US/docs/Glossary/Hexadecimal)

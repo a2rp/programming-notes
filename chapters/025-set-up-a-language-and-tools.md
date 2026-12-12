@@ -49,3 +49,7 @@ OUTPUT "Goal: Build a useful program"
 ```
 
 **Solved:** The expected output is two lines with those messages. If it does not appear, check the file path, language syntax, and tool command before changing the program logic.
+
+## References
+
+- [MDN: Tools and setup](https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Environment_setup)

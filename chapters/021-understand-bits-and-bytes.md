@@ -46,3 +46,7 @@ OUTPUT bitCount
 ```
 
 **Solved:** For 12 bytes, `12 * 8 = 96` bits. For a real implementation, reject negative byte counts and decide how very large values are handled.
+
+## References
+
+- [MDN: Bits and bytes](https://developer.mozilla.org/en-US/docs/Glossary/Byte)

@@ -85,3 +85,7 @@ OUTPUT subtotal, tax, total
 ```
 
 **Solved:** subtotal is `36`, tax is `2.88`, and total is `38.88`. Each function has one clear responsibility.
+
+## References
+
+- [MDN: Functions](https://developer.mozilla.org/en-US/docs/Glossary/Function)

@@ -79,3 +79,7 @@ OUTPUT fuelNeeded
 ```
 
 **Solved:** `250 * 8 / 100 = 20`. If the distance is zero, the result is zero. Use descriptive variables so each part of the calculation is clear.
+
+## References
+
+- [MDN: Variables](https://developer.mozilla.org/en-US/docs/Glossary/Variable)

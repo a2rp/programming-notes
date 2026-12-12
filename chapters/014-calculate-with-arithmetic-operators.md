@@ -56,3 +56,7 @@ OUTPUT hours, minutes, seconds
 ```
 
 **Solved:** For `3672`, hours are `1`; remaining seconds are `72`; minutes are `1`; leftover seconds are `12`. Output `1:01:12` if zero-padding is desired.
+
+## References
+
+- [MDN: Arithmetic operators](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators)

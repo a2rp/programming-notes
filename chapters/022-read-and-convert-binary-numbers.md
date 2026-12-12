@@ -59,3 +59,7 @@ OUTPUT value
 ```
 
 **Solved:** `1*8 + 0*4 + 1*2 + 0*1 = 10`. A general version can calculate each weight as a power of two based on the remaining positions.
+
+## References
+
+- [Khan Academy: Binary numbers](https://www.khanacademy.org/computing/computer-science/informationtheory)

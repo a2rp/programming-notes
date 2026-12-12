@@ -53,3 +53,7 @@ OUTPUT subtotal, discount, afterDiscount, finalBill
 ```
 
 **Solved:** subtotal `30`, discount `3`, after-discount `27`, final bill `30`. Named steps remove ambiguity about operation order.
+
+## References
+
+- [MDN: Expressions and operators](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Expressions_and_operators)

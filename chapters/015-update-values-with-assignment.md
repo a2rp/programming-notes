@@ -62,3 +62,7 @@ OUTPUT balance
 ```
 
 **Solved:** displayed balances are `100`, `125`, and `85`. A real account should validate that a withdrawal is permitted before reducing the balance.
+
+## References
+
+- [MDN: Assignment operators](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Assignment)

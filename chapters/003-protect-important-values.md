@@ -73,3 +73,7 @@ OUTPUT fahrenheit
 ```
 
 **Solved:** `20 * 9 / 5 + 32 = 68`. The named constants expose the conversion rule and make the calculation readable.
+
+## References
+
+- [MDN: const](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/const)

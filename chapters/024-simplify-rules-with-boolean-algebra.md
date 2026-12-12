@@ -62,3 +62,7 @@ mayView = (isPublic OR isOwner) AND NOT isSuspended
 ```
 
 **Solved:** `(false OR true) AND NOT false` becomes `true AND true`, therefore `mayView` is true. If the account is suspended, the final AND makes the result false regardless of ownership or visibility.
+
+## References
+
+- [NIST: Boolean algebra](https://www.nist.gov/dads/HTML/booleanAlgebra.html)

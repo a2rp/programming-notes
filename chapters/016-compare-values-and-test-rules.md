@@ -59,3 +59,7 @@ END IF
 ```
 
 **Solved:** `84` is Pass, `49` is Try again, and `101` is Invalid. The invalid check comes first so out-of-range scores cannot pass.
+
+## References
+
+- [MDN: Equality comparisons](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Equality_comparisons_and_sameness)
